@@ -1,0 +1,54 @@
+{
+  "site": {
+    "title": "日本の税金",
+    "tagline": "税金はどこから来て、どこに行くのか",
+    "subtitle": "一般会計の歳入と歳出を、過去20年分の時系列で見る。"
+  },
+  "nav": {
+    "home": "トップ",
+    "revenue": "税収の詳細",
+    "expenditure": "歳出の詳細"
+  },
+  "top": {
+    "fiscalYearLabel": "{year}年度",
+    "fiscalYearSuffix": "年度",
+    "dataType": {
+      "budget": "当初予算",
+      "settlement": "決算"
+    },
+    "dataTypeBadge": {
+      "budget": "予算",
+      "settlement": "決算"
+    },
+    "revenueTitle": "税収はどこから",
+    "revenueSubtitle": "国は何によって税金を集めているのか",
+    "expenditureTitle": "歳出はどこへ",
+    "expenditureSubtitle": "集めた税金は何に使われているのか",
+    "total": "合計",
+    "topCategories": "主要カテゴリ",
+    "andOthers": "その他 {count} カテゴリ"
+  },
+  "trend": {
+    "title": "20年の推移",
+    "subtitle": "{from}–{to} 年度の積み上げ推移",
+    "tabRevenue": "歳入",
+    "tabExpenditure": "歳出"
+  },
+  "basis": {
+    "label": "金額表示",
+    "nominal": "名目",
+    "real": "実質（{base}年度基準）",
+    "noteReal": "* 実質値は GDPデフレーター（2015年基準を {base}年度に再基準化）で換算した近似値です。"
+  },
+  "tooltip": {
+    "share": "割合"
+  },
+  "footer": {
+    "dataSources": "データ出典",
+    "lastUpdated": "最終更新",
+    "phaseNote": "現在のデータ範囲"
+  },
+  "yearSelector": {
+    "label": "年度を選択"
+  }
+}

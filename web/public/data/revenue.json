@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "unit": "100M_JPY",
+  "currency": "JPY",
+  "years": [
+    {
+      "fiscal_year": 2005,
+      "data_type": "settlement",
+      "total": 890002,
+      "categories": {
+        "income_tax": 155859,
+        "corporation_tax": 132736,
+        "consumption_tax": 105834,
+        "other_taxes": 96225,
+        "public_bonds": 312690,
+        "other_revenue": 86658
+      }
+    },
+    {
+      "fiscal_year": 2006,
+      "data_type": "settlement",
+      "total": 844128,
+      "categories": {
+        "income_tax": 140541,
+        "corporation_tax": 149179,
+        "consumption_tax": 104633,
+        "other_taxes": 96338,
+        "public_bonds": 274700,
+        "other_revenue": 78737
+      }
+    },
+    {
+      "fiscal_year": 2007,
+      "data_type": "settlement",
+      "total": 845534,
+      "categories": {
+        "income_tax": 160800,
+        "corporation_tax": 147444,
+        "consumption_tax": 102719,
+        "other_taxes": 99219,
+        "public_bonds": 253820,
+        "other_revenue": 81532
+      }
+    },
+    {
+      "fiscal_year": 2008,
+      "data_type": "settlement",
+      "total": 884900,
+      "categories": {
+        "income_tax": 149851,
+        "corporation_tax": 100106,
+        "consumption_tax": 99689,
+        "other_taxes": 93027,
+        "public_bonds": 331680,
+        "other_revenue": 110547
+      }
+    },
+    {
+      "fiscal_year": 2009,
+      "data_type": "settlement",
+      "total": 1071142,
+      "categories": {
+        "income_tax": 129139,
+        "corporation_tax": 63564,
+        "consumption_tax": 98075,
+        "other_taxes": 96553,
+        "public_bonds": 519550,
+        "other_revenue": 164261
+      }
+    },
+    {
+      "fiscal_year": 2010,
+      "data_type": "settlement",
+      "total": 1005346,
+      "categories": {
+        "income_tax": 129844,
+        "corporation_tax": 89677,
+        "consumption_tax": 100333,
+        "other_taxes": 95014,
+        "public_bonds": 423030,
+        "other_revenue": 167448
+      }
+    },
+    {
+      "fiscal_year": 2011,
+      "data_type": "settlement",
+      "total": 987295,
+      "categories": {
+        "income_tax": 134762,
+        "corporation_tax": 93514,
+        "consumption_tax": 101946,
+        "other_taxes": 98104,
+        "public_bonds": 427980,
+        "other_revenue": 130989
+      }
+    },
+    {
+      "fiscal_year": 2012,
+      "data_type": "settlement",
+      "total": 1051779,
+      "categories": {
+        "income_tax": 139925,
+        "corporation_tax": 97583,
+        "consumption_tax": 103504,
+        "other_taxes": 98302,
+        "public_bonds": 474650,
+        "other_revenue": 137815
+      }
+    },
+    {
+      "fiscal_year": 2013,
+      "data_type": "settlement",
+      "total": 1034411,
+      "categories": {
+        "income_tax": 155308,
+        "corporation_tax": 104937,
+        "consumption_tax": 108293,
+        "other_taxes": 100991,
+        "public_bonds": 408510,
+        "other_revenue": 156372
+      }
+    },
+    {
+      "fiscal_year": 2014,
+      "data_type": "settlement",
+      "total": 1046791,
+      "categories": {
+        "income_tax": 167902,
+        "corporation_tax": 110316,
+        "consumption_tax": 160290,
+        "other_taxes": 101199,
+        "public_bonds": 384929,
+        "other_revenue": 122155
+      }
+    },
+    {
+      "fiscal_year": 2015,
+      "data_type": "settlement",
+      "total": 1021754,
+      "categories": {
+        "income_tax": 178071,
+        "corporation_tax": 108274,
+        "consumption_tax": 174263,
+        "other_taxes": 102246,
+        "public_bonds": 349183,
+        "other_revenue": 109717
+      }
+    },
+    {
+      "fiscal_year": 2016,
+      "data_type": "settlement",
+      "total": 1027740,
+      "categories": {
+        "income_tax": 176111,
+        "corporation_tax": 103289,
+        "consumption_tax": 172282,
+        "other_taxes": 103004,
+        "public_bonds": 380346,
+        "other_revenue": 92708
+      }
+    },
+    {
+      "fiscal_year": 2017,
+      "data_type": "settlement",
+      "total": 1036441,
+      "categories": {
+        "income_tax": 188816,
+        "corporation_tax": 119953,
+        "consumption_tax": 175139,
+        "other_taxes": 103967,
+        "public_bonds": 335546,
+        "other_revenue": 113020
+      }
+    },
+    {
+      "fiscal_year": 2018,
+      "data_type": "settlement",
+      "total": 1056973,
+      "categories": {
+        "income_tax": 199006,
+        "corporation_tax": 123180,
+        "consumption_tax": 176809,
+        "other_taxes": 104569,
+        "public_bonds": 343954,
+        "other_revenue": 109455
+      }
+    },
+    {
+      "fiscal_year": 2019,
+      "data_type": "settlement",
+      "total": 1091624,
+      "categories": {
+        "income_tax": 191707,
+        "corporation_tax": 107971,
+        "consumption_tax": 183527,
+        "other_taxes": 101210,
+        "public_bonds": 365819,
+        "other_revenue": 141390
+      }
+    },
+    {
+      "fiscal_year": 2020,
+      "data_type": "settlement",
+      "total": 1845788,
+      "categories": {
+        "income_tax": 191898,
+        "corporation_tax": 112346,
+        "consumption_tax": 209714,
+        "other_taxes": 94258,
+        "public_bonds": 1085539,
+        "other_revenue": 152033
+      }
+    },
+    {
+      "fiscal_year": 2021,
+      "data_type": "settlement",
+      "total": 1694031,
+      "categories": {
+        "income_tax": 213822,
+        "corporation_tax": 136428,
+        "consumption_tax": 218886,
+        "other_taxes": 101243,
+        "public_bonds": 576550,
+        "other_revenue": 447102
+      }
+    },
+    {
+      "fiscal_year": 2022,
+      "data_type": "settlement",
+      "total": 1537295,
+      "categories": {
+        "income_tax": 225217,
+        "corporation_tax": 149398,
+        "consumption_tax": 230793,
+        "other_taxes": 105966,
+        "public_bonds": 504789,
+        "other_revenue": 321132
+      }
+    },
+    {
+      "fiscal_year": 2023,
+      "data_type": "settlement",
+      "total": 1402015,
+      "categories": {
+        "income_tax": 220530,
+        "corporation_tax": 158606,
+        "consumption_tax": 230923,
+        "other_taxes": 110702,
+        "public_bonds": 349980,
+        "other_revenue": 331274
+      }
+    },
+    {
+      "fiscal_year": 2024,
+      "data_type": "settlement",
+      "total": 1359810,
+      "categories": {
+        "income_tax": 212086,
+        "corporation_tax": 179102,
+        "consumption_tax": 250212,
+        "other_taxes": 110921,
+        "public_bonds": 371390,
+        "other_revenue": 236099
+      }
+    },
+    {
+      "fiscal_year": 2025,
+      "data_type": "budget",
+      "total": 1151979,
+      "categories": {
+        "income_tax": 226660,
+        "corporation_tax": 192450,
+        "consumption_tax": 249080,
+        "other_taxes": 110000,
+        "other_revenue": 87318,
+        "public_bonds": 286471
+      }
+    }
+  ]
+}

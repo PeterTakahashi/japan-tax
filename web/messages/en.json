@@ -1,0 +1,54 @@
+{
+  "site": {
+    "title": "Japan's Tax",
+    "tagline": "Where does the tax money come from, and where does it go?",
+    "subtitle": "A 20-year view of Japan's general account revenue and expenditure."
+  },
+  "nav": {
+    "home": "Home",
+    "revenue": "Revenue detail",
+    "expenditure": "Expenditure detail"
+  },
+  "top": {
+    "fiscalYearLabel": "FY{year}",
+    "fiscalYearSuffix": "",
+    "dataType": {
+      "budget": "Budget",
+      "settlement": "Settlement"
+    },
+    "dataTypeBadge": {
+      "budget": "Budget",
+      "settlement": "Settlement"
+    },
+    "revenueTitle": "Where the money comes from",
+    "revenueSubtitle": "How the state collects its revenue",
+    "expenditureTitle": "Where the money goes",
+    "expenditureSubtitle": "What the collected tax is spent on",
+    "total": "Total",
+    "topCategories": "Top categories",
+    "andOthers": "and {count} more"
+  },
+  "trend": {
+    "title": "20-year trend",
+    "subtitle": "Stacked composition, FY{from}–FY{to}",
+    "tabRevenue": "Revenue",
+    "tabExpenditure": "Expenditure"
+  },
+  "basis": {
+    "label": "Amount basis",
+    "nominal": "Nominal",
+    "real": "Real (FY{base} prices)",
+    "noteReal": "* Real values are approximated via the GDP deflator (2015 base, rebased to FY{base})."
+  },
+  "tooltip": {
+    "share": "Share"
+  },
+  "footer": {
+    "dataSources": "Data sources",
+    "lastUpdated": "Last updated",
+    "phaseNote": "Current data scope"
+  },
+  "yearSelector": {
+    "label": "Select fiscal year"
+  }
+}

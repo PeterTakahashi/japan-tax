@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "unit": "100M_JPY",
+  "currency": "JPY",
+  "years": [
+    {
+      "fiscal_year": 2005,
+      "data_type": "settlement",
+      "total": 855196,
+      "categories": {
+        "social_security": 206031,
+        "education_science": 57009,
+        "national_debt_service": 187360,
+        "other_expenditure": 97709,
+        "local_allocation_tax": 174406,
+        "defense": 48776,
+        "public_works": 83905
+      }
+    },
+    {
+      "fiscal_year": 2006,
+      "data_type": "settlement",
+      "total": 814456,
+      "categories": {
+        "social_security": 205550,
+        "education_science": 53306,
+        "national_debt_service": 180369,
+        "other_expenditure": 82957,
+        "local_allocation_tax": 167010,
+        "defense": 48175,
+        "public_works": 77089
+      }
+    },
+    {
+      "fiscal_year": 2007,
+      "data_type": "settlement",
+      "total": 818426,
+      "categories": {
+        "social_security": 211410,
+        "education_science": 54577,
+        "national_debt_service": 192904,
+        "other_expenditure": 90072,
+        "local_allocation_tax": 149316,
+        "defense": 47576,
+        "public_works": 72571
+      }
+    },
+    {
+      "fiscal_year": 2008,
+      "data_type": "settlement",
+      "total": 846974,
+      "categories": {
+        "social_security": 225617,
+        "education_science": 54870,
+        "national_debt_service": 191665,
+        "other_expenditure": 100788,
+        "local_allocation_tax": 156792,
+        "defense": 48033,
+        "public_works": 69209
+      }
+    },
+    {
+      "fiscal_year": 2009,
+      "data_type": "settlement",
+      "total": 1009735,
+      "categories": {
+        "social_security": 287162,
+        "education_science": 61575,
+        "national_debt_service": 184448,
+        "other_expenditure": 179172,
+        "local_allocation_tax": 165733,
+        "defense": 48113,
+        "public_works": 83532
+      }
+    },
+    {
+      "fiscal_year": 2010,
+      "data_type": "settlement",
+      "total": 953124,
+      "categories": {
+        "social_security": 282489,
+        "education_science": 60514,
+        "national_debt_service": 195439,
+        "other_expenditure": 122054,
+        "local_allocation_tax": 187904,
+        "defense": 46696,
+        "public_works": 58028
+      }
+    },
+    {
+      "fiscal_year": 2011,
+      "data_type": "settlement",
+      "total": 1007155,
+      "categories": {
+        "social_security": 297777,
+        "education_science": 60359,
+        "national_debt_service": 196277,
+        "other_expenditure": 150906,
+        "local_allocation_tax": 194507,
+        "defense": 48181,
+        "public_works": 59148
+      }
+    },
+    {
+      "fiscal_year": 2012,
+      "data_type": "settlement",
+      "total": 970872,
+      "categories": {
+        "social_security": 291976,
+        "education_science": 59607,
+        "national_debt_service": 210107,
+        "other_expenditure": 134960,
+        "local_allocation_tax": 168847,
+        "defense": 47615,
+        "public_works": 57760
+      }
+    },
+    {
+      "fiscal_year": 2013,
+      "data_type": "settlement",
+      "total": 1001890,
+      "categories": {
+        "social_security": 292320,
+        "education_science": 61614,
+        "national_debt_service": 212935,
+        "other_expenditure": 131811,
+        "local_allocation_tax": 175535,
+        "defense": 47923,
+        "public_works": 79752
+      }
+    },
+    {
+      "fiscal_year": 2014,
+      "data_type": "settlement",
+      "total": 988135,
+      "categories": {
+        "social_security": 301709,
+        "education_science": 58660,
+        "national_debt_service": 221857,
+        "other_expenditure": 111110,
+        "local_allocation_tax": 170963,
+        "defense": 50628,
+        "public_works": 73208
+      }
+    },
+    {
+      "fiscal_year": 2015,
+      "data_type": "settlement",
+      "total": 982303,
+      "categories": {
+        "social_security": 313977,
+        "education_science": 55740,
+        "national_debt_service": 224635,
+        "other_expenditure": 104861,
+        "local_allocation_tax": 168008,
+        "defense": 51303,
+        "public_works": 63779
+      }
+    },
+    {
+      "fiscal_year": 2016,
+      "data_type": "settlement",
+      "total": 975419,
+      "categories": {
+        "social_security": 322082,
+        "education_science": 55983,
+        "national_debt_service": 220856,
+        "other_expenditure": 104510,
+        "local_allocation_tax": 153393,
+        "defense": 51498,
+        "public_works": 67097
+      }
+    },
+    {
+      "fiscal_year": 2017,
+      "data_type": "settlement",
+      "total": 981156,
+      "categories": {
+        "social_security": 325211,
+        "education_science": 57031,
+        "national_debt_service": 225208,
+        "other_expenditure": 96176,
+        "local_allocation_tax": 155671,
+        "defense": 52743,
+        "public_works": 69116
+      }
+    },
+    {
+      "fiscal_year": 2018,
+      "data_type": "settlement",
+      "total": 989747,
+      "categories": {
+        "social_security": 325691,
+        "education_science": 57482,
+        "national_debt_service": 225286,
+        "other_expenditure": 97145,
+        "local_allocation_tax": 160258,
+        "defense": 54750,
+        "public_works": 69135
+      }
+    },
+    {
+      "fiscal_year": 2019,
+      "data_type": "settlement",
+      "total": 1013664,
+      "categories": {
+        "social_security": 335007,
+        "education_science": 59105,
+        "national_debt_service": 222857,
+        "other_expenditure": 104008,
+        "local_allocation_tax": 160325,
+        "defense": 56266,
+        "public_works": 76096
+      }
+    },
+    {
+      "fiscal_year": 2020,
+      "data_type": "settlement",
+      "total": 1475974,
+      "categories": {
+        "social_security": 429979,
+        "education_science": 91942,
+        "national_debt_service": 223256,
+        "other_expenditure": 429047,
+        "local_allocation_tax": 162562,
+        "defense": 55053,
+        "public_works": 84135
+      }
+    },
+    {
+      "fiscal_year": 2021,
+      "data_type": "settlement",
+      "total": 1446495,
+      "categories": {
+        "social_security": 501610,
+        "education_science": 79557,
+        "national_debt_service": 245893,
+        "other_expenditure": 277722,
+        "local_allocation_tax": 195576,
+        "defense": 60137,
+        "public_works": 86000
+      }
+    },
+    {
+      "fiscal_year": 2022,
+      "data_type": "settlement",
+      "total": 1323856,
+      "categories": {
+        "social_security": 438680,
+        "education_science": 86692,
+        "national_debt_service": 238697,
+        "other_expenditure": 248103,
+        "local_allocation_tax": 175134,
+        "defense": 55286,
+        "public_works": 81264
+      }
+    },
+    {
+      "fiscal_year": 2023,
+      "data_type": "settlement",
+      "total": 1275790,
+      "categories": {
+        "social_security": 362221,
+        "education_science": 81599,
+        "national_debt_service": 255011,
+        "other_expenditure": 207631,
+        "local_allocation_tax": 171812,
+        "defense": 115474,
+        "public_works": 82042
+      }
+    },
+    {
+      "fiscal_year": 2024,
+      "data_type": "settlement",
+      "total": 1230240,
+      "categories": {
+        "social_security": 357792,
+        "education_science": 68682,
+        "national_debt_service": 256894,
+        "other_expenditure": 180405,
+        "local_allocation_tax": 196200,
+        "defense": 86399,
+        "public_works": 83868
+      }
+    },
+    {
+      "fiscal_year": 2025,
+      "data_type": "budget",
+      "total": 1151979,
+      "categories": {
+        "social_security": 382938,
+        "national_debt_service": 282178,
+        "local_allocation_tax": 188728,
+        "defense": 86691,
+        "public_works": 60858,
+        "education_science": 56560,
+        "other_expenditure": 94026
+      }
+    }
+  ]
+}

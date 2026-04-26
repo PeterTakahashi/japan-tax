@@ -1,0 +1,54 @@
+{
+  "site": {
+    "title": "日本的税金",
+    "tagline": "税金从哪里来，又用到了哪里？",
+    "subtitle": "以过去20年的时序，看日本一般会计的收入与支出。"
+  },
+  "nav": {
+    "home": "首页",
+    "revenue": "税收明细",
+    "expenditure": "支出明细"
+  },
+  "top": {
+    "fiscalYearLabel": "{year}财年",
+    "fiscalYearSuffix": "财年",
+    "dataType": {
+      "budget": "当初预算",
+      "settlement": "决算"
+    },
+    "dataTypeBadge": {
+      "budget": "预算",
+      "settlement": "决算"
+    },
+    "revenueTitle": "税金从哪里来",
+    "revenueSubtitle": "国家是依靠什么来收取税金的",
+    "expenditureTitle": "税金去到哪里",
+    "expenditureSubtitle": "收上来的税金都用在了什么地方",
+    "total": "总额",
+    "topCategories": "主要类别",
+    "andOthers": "其他 {count} 项"
+  },
+  "trend": {
+    "title": "20年趋势",
+    "subtitle": "FY{from}–FY{to} 堆叠构成",
+    "tabRevenue": "税收",
+    "tabExpenditure": "支出"
+  },
+  "basis": {
+    "label": "金额基准",
+    "nominal": "名义",
+    "real": "实际（FY{base} 基准）",
+    "noteReal": "* 实际值由GDP平减指数（以2015为基期，再以FY{base}重新基期）近似换算。"
+  },
+  "tooltip": {
+    "share": "占比"
+  },
+  "footer": {
+    "dataSources": "数据来源",
+    "lastUpdated": "最后更新",
+    "phaseNote": "当前数据范围"
+  },
+  "yearSelector": {
+    "label": "选择财年"
+  }
+}

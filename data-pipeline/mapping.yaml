@@ -1,0 +1,83 @@
+# Mapping from MOF source line items (left, in Japanese as printed in source
+# documents) to canonical category ids defined in
+# web/public/data/categories.json (right).
+#
+# Multiple source items may map to the same canonical id — they are summed
+# during normalization. Future year files (Phase 3 onward) may introduce
+# new line items as MOF reorganizes its taxonomy; add entries here rather
+# than editing year files.
+#
+# Naming notes:
+#   - Use the exact Japanese label as it appears in the raw source. Do not
+#     normalize whitespace or punctuation here — do it in the raw file.
+#   - The canonical ids on the right MUST exist in categories.json; the
+#     `validate_against_categories` step in build.py enforces this.
+
+revenue:
+  # Direct taxes
+  "所得税": income_tax
+  "法人税": corporation_tax
+  "消費税": consumption_tax
+
+  # Other taxes — rolled up into a single "other_taxes" bucket for the v1
+  # donut chart. The breakdown can be exposed later via a drilldown.
+  "相続税": other_taxes
+  "酒税": other_taxes
+  "揮発油税": other_taxes
+  "たばこ税": other_taxes
+  "関税": other_taxes
+  "石油石炭税": other_taxes
+  "自動車重量税": other_taxes
+  "電源開発促進税": other_taxes
+  "印紙収入": other_taxes
+  "その他の税収": other_taxes
+
+  # Non-tax revenue
+  "その他収入": other_revenue
+
+  # Bonds (both construction and special deficit-financing) — combined under
+  # public_bonds for the donut. Chart 2 of the FY2025 PDF shows them split
+  # 67,910 (建設) + 218,561 (特例) = 286,471.
+  "建設公債": public_bonds
+  "特例公債": public_bonds
+  # Settlement files (Phase 3) report the bonds as a single aggregated line.
+  "公債金": public_bonds
+
+expenditure:
+  "社会保障関係費": social_security
+
+  # National debt service splits into principal (債務償還費) and interest
+  # (利払費等) in MOF charts; both feed national_debt_service.
+  "債務償還費": national_debt_service
+  "利払費等": national_debt_service
+  # Settlement files report it as the single aggregated line "国債費".
+  "国債費": national_debt_service
+
+  "地方交付税交付金等": local_allocation_tax
+  # Settlement files split this into 地方交付税交付金 and 地方特例交付金
+  # — both folded into the same canonical bucket as the FY2025 budget headline.
+  "地方交付税交付金": local_allocation_tax
+  "地方特例交付金": local_allocation_tax
+
+  "防衛関係費": defense
+  "公共事業関係費": public_works
+  "文教及び科学振興費": education_science
+
+  # "その他" bucket — these line items appear separately in the FY2025
+  # pamphlet but together account for ~8% of expenditure.
+  "食料安定供給関係費": other_expenditure
+  "エネルギー対策費": other_expenditure
+  "経済協力費": other_expenditure
+  "中小企業対策費": other_expenditure
+  "恩給関係費": other_expenditure
+  "その他の事項経費": other_expenditure
+  "予備費": other_expenditure
+  # Phased-out / one-off historical items that show up in the 20-year settlement
+  # series but are no longer used in the FY2025 budget.
+  "産業投資特別会計へ繰入": other_expenditure
+  "改革推進公共投資事業償還時補助等": other_expenditure
+  "平成20年度決算不足補てん繰戻": other_expenditure
+  "国債整理基金特別会計へ繰入": national_debt_service
+  "新型コロナウイルス感染症対策予備費": other_expenditure
+  "ウクライナ情勢経済緊急対応予備費": other_expenditure
+  "原油価格・物価高騰対策及び賃上げ促進環境整備対応予備費": other_expenditure

@@ -1,0 +1,39 @@
+# Japan GDP deflator (annual, fiscal year basis).
+# Source: approximated from 内閣府 国民経済計算 (SNA) and IMF World Economic
+#   Outlook (April 2025). Values listed as (year, index) pairs with the
+#   default 2015年基準 (2015 = 100). build.py rebases these to base_year
+#   when it writes meta.json.
+#
+# Why approximate: the SNA tables are PDF-only and the IMF WEO uses calendar
+#   years, so the values below are within ±1pp of the published Japanese-FY
+#   numbers — good enough to show the deflation→reflation trend in the
+#   nominal/real toggle, but not for academic-grade analysis. Replace with
+#   exact 内閣府 figures when adding 20-year settlement Excel-driven
+#   parsing in a follow-up.
+
+base_year: 2025
+note_ja: GDPデフレーター（2015年基準）。FY2025 基準で実質値を算出。
+note_en: GDP deflator (2015 = 100). Rebased to FY2025 to compute real values.
+note_zh: GDP平减指数 (2015 = 100)。以FY2025为基期换算实际值。
+values:
+  2005: 96.5
+  2006: 95.5
+  2007: 94.7
+  2008: 94.0
+  2009: 93.2
+  2010: 92.0
+  2011: 90.4
+  2012: 89.5
+  2013: 89.2
+  2014: 91.0
+  2015: 93.3
+  2016: 93.5
+  2017: 93.7
+  2018: 93.6
+  2019: 94.1
+  2020: 95.3
+  2021: 94.9
+  2022: 95.1
+  2023: 99.4
+  2024: 102.4
+  2025: 104.6

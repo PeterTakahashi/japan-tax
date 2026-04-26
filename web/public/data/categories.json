@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "revenue": [
+    {
+      "id": "income_tax",
+      "labels": {
+        "ja": "所得税",
+        "en": "Income Tax",
+        "zh": "所得税"
+      },
+      "color": "#d4a574",
+      "description": {
+        "ja": "個人の所得に対して課される税。給与所得・事業所得・利子所得などが対象。",
+        "en": "Tax on individual income, including wages, business profits, and interest.",
+        "zh": "对个人所得征收的税，包括工资、营业利润和利息所得。"
+      }
+    },
+    {
+      "id": "corporation_tax",
+      "labels": {
+        "ja": "法人税",
+        "en": "Corporation Tax",
+        "zh": "法人税"
+      },
+      "color": "#b88a8a",
+      "description": {
+        "ja": "法人の所得（利益）に対して課される税。",
+        "en": "Tax on the profits of corporations.",
+        "zh": "对法人所得（利润）征收的税。"
+      }
+    },
+    {
+      "id": "consumption_tax",
+      "labels": {
+        "ja": "消費税",
+        "en": "Consumption Tax",
+        "zh": "消费税"
+      },
+      "color": "#c89968",
+      "description": {
+        "ja": "商品・サービスの消費に対して課される税。標準税率は10%。",
+        "en": "Tax on the consumption of goods and services. Standard rate is 10%.",
+        "zh": "对商品和服务的消费征收的税。标准税率为10%。"
+      }
+    },
+    {
+      "id": "other_taxes",
+      "labels": {
+        "ja": "その他の税収",
+        "en": "Other Tax Revenue",
+        "zh": "其他税收"
+      },
+      "color": "#a89478",
+      "description": {
+        "ja": "相続税・酒税・揮発油税・たばこ税・関税・印紙収入など。",
+        "en": "Inheritance tax, liquor tax, gasoline tax, tobacco tax, customs duties, stamp revenue, and others.",
+        "zh": "继承税、酒税、汽油税、烟草税、关税、印花税收入等。"
+      }
+    },
+    {
+      "id": "other_revenue",
+      "labels": {
+        "ja": "その他収入",
+        "en": "Other Revenue",
+        "zh": "其他收入"
+      },
+      "color": "#8a8a9a",
+      "description": {
+        "ja": "国有財産処分収入・配当金・特別会計受入金など、税以外の収入。",
+        "en": "Non-tax revenue, including proceeds from state-owned assets, dividends, and transfers from special accounts.",
+        "zh": "非税收入，包括国有资产处置收入、股息和特别会计转入等。"
+      }
+    },
+    {
+      "id": "public_bonds",
+      "labels": {
+        "ja": "公債金",
+        "en": "Public Bonds",
+        "zh": "公债金"
+      },
+      "color": "#b8847a",
+      "description": {
+        "ja": "国が発行する国債による借入金。建設公債と特例公債（赤字国債）を含む。",
+        "en": "Borrowing through the issuance of government bonds. Includes construction bonds and special deficit-financing bonds.",
+        "zh": "通过发行国债的借款，包括建设公债和特例公债（赤字国债）。"
+      }
+    }
+  ],
+  "expenditure": [
+    {
+      "id": "social_security",
+      "labels": {
+        "ja": "社会保障関係費",
+        "en": "Social Security",
+        "zh": "社会保障"
+      },
+      "color": "#6b8e9e",
+      "description": {
+        "ja": "年金・医療・介護・子育て支援などに充てられる経費。",
+        "en": "Spending on pensions, medical care, long-term care, and child-rearing support.",
+        "zh": "用于养老金、医疗、护理和育儿支援等的支出。"
+      }
+    },
+    {
+      "id": "national_debt_service",
+      "labels": {
+        "ja": "国債費",
+        "en": "National Debt Service",
+        "zh": "国债费"
+      },
+      "color": "#9c8aa6",
+      "description": {
+        "ja": "過去に発行した国債の元本償還と利払いに充てられる経費。",
+        "en": "Repayment of principal and interest on previously issued government bonds.",
+        "zh": "用于偿还过去发行的国债本金和利息的支出。"
+      }
+    },
+    {
+      "id": "local_allocation_tax",
+      "labels": {
+        "ja": "地方交付税交付金等",
+        "en": "Local Allocation Tax Grants",
+        "zh": "地方交付税"
+      },
+      "color": "#7a9b8a",
+      "description": {
+        "ja": "地方公共団体間の財源不均衡を調整するため、国から地方へ交付される財源。",
+        "en": "Grants from the national government to local governments to equalize fiscal capacity.",
+        "zh": "为调整地方公共团体之间的财源不均衡，由国家向地方交付的财源。"
+      }
+    },
+    {
+      "id": "defense",
+      "labels": {
+        "ja": "防衛関係費",
+        "en": "Defense",
+        "zh": "防卫"
+      },
+      "color": "#6b7a8e",
+      "description": {
+        "ja": "自衛隊の人件費・装備品調達・施設整備などの防衛関連経費。",
+        "en": "Spending on Self-Defense Forces personnel, equipment procurement, and facilities.",
+        "zh": "自卫队的人员费、装备采购和设施建设等防卫相关支出。"
+      }
+    },
+    {
+      "id": "public_works",
+      "labels": {
+        "ja": "公共事業関係費",
+        "en": "Public Works",
+        "zh": "公共事业"
+      },
+      "color": "#88a890",
+      "description": {
+        "ja": "道路・河川・港湾・住宅・上下水道などのインフラ整備費。",
+        "en": "Infrastructure spending on roads, rivers, ports, housing, and water systems.",
+        "zh": "道路、河川、港口、住宅、给排水等基础设施建设支出。"
+      }
+    },
+    {
+      "id": "education_science",
+      "labels": {
+        "ja": "文教及び科学振興費",
+        "en": "Education and Science",
+        "zh": "文教及科学振兴"
+      },
+      "color": "#7e94b4",
+      "description": {
+        "ja": "義務教育・高等教育・科学技術研究などへの経費。",
+        "en": "Spending on compulsory education, higher education, and scientific research.",
+        "zh": "义务教育、高等教育、科学技术研究等支出。"
+      }
+    },
+    {
+      "id": "other_expenditure",
+      "labels": {
+        "ja": "その他",
+        "en": "Other",
+        "zh": "其他"
+      },
+      "color": "#9a9a9a",
+      "description": {
+        "ja": "食料安定供給・エネルギー対策・経済協力・中小企業対策・恩給・予備費など。",
+        "en": "Food supply stability, energy policy, economic cooperation, SME support, pensions for veterans, contingency reserves, and others.",
+        "zh": "粮食稳定供给、能源对策、经济合作、中小企业对策、恩给、预备费等。"
+      }
+    }
+  ]
+}
